@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aura Unit Converter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aura" aria-hidden="true"></div>
+  <main>
+    <h1>Unit Converter</h1>
+    <form id="form">
+      <label>Type<select id="type"></select></label>
+      <label>Value<input id="value" type="number" step="any" value="1"></label>
+      <label>From<select id="from"></select></label>
+      <label>To<select id="to"></select></label>
+      <button type="button" id="swap">Swap units</button>
+    </form>
+    <p id="out" role="status"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
